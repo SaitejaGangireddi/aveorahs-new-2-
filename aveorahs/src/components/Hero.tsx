@@ -68,7 +68,7 @@ export default function Hero() {
 
           <div className="relative rounded-3xl overflow-hidden border border-[#E5C158]/30 shadow-[0_25px_60px_rgba(0,0,0,0.7)] group bg-[#241815]">
             <img
-              src="https://res.cloudinary.com/dmkjnuolr/image/upload/v1793005414/Warm_Luxury_AVEORAHS_Reception_pvkabn.png"
+              src="https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911324/_AS_0661_bzneul.jpg"
               alt="Kondapur Clinic"
               className="w-full h-[440px] sm:h-[520px] object-cover transition-transform duration-700 group-hover:scale-105"
             />
@@ -89,7 +89,7 @@ export default function Hero() {
               </div>
 
               <a
-                href="#portfolio"
+                href="#skin-clinic-kondapur"
                 className="p-3 rounded-full bg-[#E5C158]/20 hover:bg-[#E5C158] text-white hover:text-[#241815] border border-[#E5C158]/40 transition-all shrink-0"
                 aria-label="View Project"
               >

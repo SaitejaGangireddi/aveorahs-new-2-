@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import { ArrowUpRight, Play, Eye } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 
 interface Project {
   id: string;
@@ -46,6 +46,89 @@ const projects: Project[] = [
   },
 ];
 
+const skinClinicImages: { src: string; alt: string }[] = [
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911325/_AS_0670_xbmu3a.jpg",
+    alt: "Skin Clinic Kondapur - Reception & Waiting Lounge Wide View",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797910625/_AS_0678_dfmqel.jpg",
+    alt: "Skin Clinic Kondapur - Sculpted Reception Desk",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911325/_AS_0717_mesn6i.jpg",
+    alt: "Skin Clinic Kondapur - Arched Waiting Lounge",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911332/_AS_0798_vnehyu.jpg",
+    alt: "Skin Clinic Kondapur - Wave Cove Corridor",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911332/_AS_0808_owit33.jpg",
+    alt: "Skin Clinic Kondapur - Corridor Perspective",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911330/_AS_0787_sbaxzp.jpg",
+    alt: "Skin Clinic Kondapur - Procedure Room Hallway",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911328/_AS_0748_s8fly8.jpg",
+    alt: "Skin Clinic Kondapur - Textured Botanical Feature Wall",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911329/_AS_0760_vu0nqh.jpg",
+    alt: "Skin Clinic Kondapur - Consultation Wall Detail",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911327/_AS_0723_dolfvz.jpg",
+    alt: "Skin Clinic Kondapur - Lounge Corner Seating",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911325/_AS_0691_wjdkjr.jpg",
+    alt: "Skin Clinic Kondapur - Pharmacy Counter",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911328/_AS_0704_snk8wj.jpg",
+    alt: "Skin Clinic Kondapur - Arched Fluted Glass Door",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911326/_AS_0738_ptxnni.jpg",
+    alt: "Skin Clinic Kondapur - Seating Area",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911328/_AS_0742_a5jnd6.jpg",
+    alt: "Skin Clinic Kondapur - Drapery Detail",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911326/_AS_0708_fm6hee.jpg",
+    alt: "Skin Clinic Kondapur - Procedure Room Curtain & Storage",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911337/_AS_0925_krwvqg.jpg",
+    alt: "Skin Clinic Kondapur - Treatment Room Interior",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911335/_AS_0857_cmfzgw.jpg",
+    alt: "Skin Clinic Kondapur - Cabinetry & Vanity Unit",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911336/_AS_0890_fsvg98.jpg",
+    alt: "Skin Clinic Kondapur - Washbasin & Window Drapes",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911331/_AS_0773_vtrpg3.jpg",
+    alt: "Skin Clinic Kondapur - Built-in Storage Credenza",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911334/_AS_0815_nmdlxl.jpg",
+    alt: "Skin Clinic Kondapur - Consultation Corridor",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911334/_AS_0823_xlqait.jpg",
+    alt: "Skin Clinic Kondapur - Consultation Room Door",
+  },
+];
+
 export default function PortfolioWalkthrough() {
   const [filter, setFilter] = useState<string>("all");
 
@@ -81,7 +164,7 @@ export default function PortfolioWalkthrough() {
         </div>
       </div>
 
-      {/* Grid */}
+      {/* Grid (Existing 4 Projects) */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {filtered.map((item) => (
           <div
@@ -118,6 +201,46 @@ export default function PortfolioWalkthrough() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* New Section: Skin Clinic, Kondapur (All 20 Site Photos) */}
+      <div id="skin-clinic-kondapur" className="mt-24 pt-20 border-t border-[#C98242]/20">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span className="text-[10px] font-semibold tracking-[0.35em] uppercase text-[#E5C158]">
+              Featured Site Gallery
+            </span>
+            <h3 className="text-3xl sm:text-4xl font-serif text-white tracking-tight mt-2">
+              Skin Clinic, Kondapur
+            </h3>
+          </div>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#241815] border border-[#C98242]/30 text-xs text-[#D6C7B2]">
+            <MapPin className="w-3.5 h-3.5 text-[#E5C158]" />
+            <span>Kondapur, Hyderabad • {skinClinicImages.length} Site Photos</span>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {skinClinicImages.map((image, idx) => (
+            <div
+              key={image.src}
+              className="group relative rounded-2xl overflow-hidden bg-[#241815] border border-[#C98242]/25 hover:border-[#E5C158]/60 transition-all duration-500 shadow-lg"
+            >
+              <div className="relative h-64 sm:h-72 overflow-hidden">
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  loading="lazy"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#241815]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <span className="absolute bottom-3 left-4 text-[10px] font-semibold tracking-widest uppercase text-[#F3E2B4] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  {String(idx + 1).padStart(2, "0")} / {skinClinicImages.length}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

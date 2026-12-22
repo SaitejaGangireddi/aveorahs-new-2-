@@ -24,8 +24,8 @@ export default function BeforeAfter() {
       <div className="relative w-full h-[380px] sm:h-[540px] rounded-3xl overflow-hidden border border-[#E5C158]/30 shadow-2xl select-none group">
         {/* After Image (Background) */}
         <img
-          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85"
-          alt="Completed Living Lounge"
+          src="https://res.cloudinary.com/dmkjnuolr/image/upload/v1797911325/_AS_0670_xbmu3a.jpg"
+          alt="Completed Skin Clinic Reception Lounge"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute top-6 right-6 px-4 py-1.5 rounded-full bg-[#1A1210]/80 backdrop-blur-md text-[10px] font-semibold tracking-widest text-[#E5C158] border border-[#C98242]/30 uppercase">
