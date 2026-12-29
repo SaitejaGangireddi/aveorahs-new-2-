@@ -49,35 +49,15 @@ const projects: Project[] = [
 const skinClinicImages: { src: string; alt: string }[] = [
   {
     src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911325/_AS_0670_xbmu3a.jpg",
-    alt: "Skin Clinic Kondapur - Reception & Waiting Lounge Wide View",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797910625/_AS_0678_dfmqel.jpg",
-    alt: "Skin Clinic Kondapur - Sculpted Reception Desk",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911325/_AS_0717_mesn6i.jpg",
-    alt: "Skin Clinic Kondapur - Arched Waiting Lounge",
+    alt: "Skin Clinic Kondapur - Reception & Waiting Lounge",
   },
   {
     src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911332/_AS_0798_vnehyu.jpg",
     alt: "Skin Clinic Kondapur - Wave Cove Corridor",
   },
   {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911332/_AS_0808_owit33.jpg",
-    alt: "Skin Clinic Kondapur - Corridor Perspective",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911330/_AS_0787_sbaxzp.jpg",
-    alt: "Skin Clinic Kondapur - Procedure Room Hallway",
-  },
-  {
     src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911328/_AS_0748_s8fly8.jpg",
     alt: "Skin Clinic Kondapur - Textured Botanical Feature Wall",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911329/_AS_0760_vu0nqh.jpg",
-    alt: "Skin Clinic Kondapur - Consultation Wall Detail",
   },
   {
     src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911327/_AS_0723_dolfvz.jpg",
@@ -88,44 +68,8 @@ const skinClinicImages: { src: string; alt: string }[] = [
     alt: "Skin Clinic Kondapur - Pharmacy Counter",
   },
   {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911328/_AS_0704_snk8wj.jpg",
-    alt: "Skin Clinic Kondapur - Arched Fluted Glass Door",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911326/_AS_0738_ptxnni.jpg",
-    alt: "Skin Clinic Kondapur - Seating Area",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911328/_AS_0742_a5jnd6.jpg",
-    alt: "Skin Clinic Kondapur - Drapery Detail",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911326/_AS_0708_fm6hee.jpg",
-    alt: "Skin Clinic Kondapur - Procedure Room Curtain & Storage",
-  },
-  {
     src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911337/_AS_0925_krwvqg.jpg",
     alt: "Skin Clinic Kondapur - Treatment Room Interior",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911335/_AS_0857_cmfzgw.jpg",
-    alt: "Skin Clinic Kondapur - Cabinetry & Vanity Unit",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911336/_AS_0890_fsvg98.jpg",
-    alt: "Skin Clinic Kondapur - Washbasin & Window Drapes",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911331/_AS_0773_vtrpg3.jpg",
-    alt: "Skin Clinic Kondapur - Built-in Storage Credenza",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911334/_AS_0815_nmdlxl.jpg",
-    alt: "Skin Clinic Kondapur - Consultation Corridor",
-  },
-  {
-    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1797911334/_AS_0823_xlqait.jpg",
-    alt: "Skin Clinic Kondapur - Consultation Room Door",
   },
 ];
 
@@ -207,7 +151,7 @@ export default function PortfolioWalkthrough() {
         ))}
       </div>
 
-      {/* New Section: Skin Clinic, Kondapur (All 20 Site Photos - Optimized) */}
+      {/* New Section: Skin Clinic, Kondapur (6 Unique Site Photos - Optimized) */}
       <div
         id="skin-clinic-kondapur"
         className="mt-24 pt-20 border-t border-[#C98242]/20"
