@@ -73,6 +73,29 @@ const skinClinicImages: { src: string; alt: string }[] = [
   },
 ];
 
+const residentialImages: { src: string; alt: string }[] = [
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1798517149/01_TV_Wall_dta2ec.png",
+    alt: "Residential Project - Living Room TV Unit with Fluted Wood & Marble Backdrop",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1798517156/02_Kids_Bedroom_ihtuub.png",
+    alt: "Residential Project - Kids Bedroom with Ganesh & Space Wallpaper",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1798517150/03_Mural_Living_Room_lxyh8q.png",
+    alt: "Residential Project - Living Room Lounge with Radha-Krishna Feature Mural",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1798517149/04_Vanity_rgvduy.png",
+    alt: "Residential Project - Arched Vanity & Washbasin Nook with Pichwai Wallpaper",
+  },
+  {
+    src: "https://res.cloudinary.com/dmkjnuolr/image/upload/f_auto,q_auto,w_800/v1798517150/05_Bedroom_byomrc.png",
+    alt: "Residential Project - Master Bedroom with Matte Charcoal Wardrobes",
+  },
+];
+
 export default function PortfolioWalkthrough() {
   const [filter, setFilter] = useState<string>("all");
 
@@ -151,7 +174,7 @@ export default function PortfolioWalkthrough() {
         ))}
       </div>
 
-      {/* New Section: Skin Clinic, Kondapur (6 Unique Site Photos - Optimized) */}
+      {/* Section: Skin Clinic, Kondapur (6 Unique Site Photos - Optimized) */}
       <div
         id="skin-clinic-kondapur"
         className="mt-24 pt-20 border-t border-[#C98242]/20"
@@ -187,6 +210,49 @@ export default function PortfolioWalkthrough() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#241815]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <span className="absolute bottom-3 left-4 text-[10px] font-semibold tracking-widest uppercase text-[#F3E2B4] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   {String(idx + 1).padStart(2, "0")} / {skinClinicImages.length}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Section: Residential Site Gallery (5 Edited Site Photos - Optimized) */}
+      <div
+        id="residential-site"
+        className="mt-24 pt-20 border-t border-[#C98242]/20"
+      >
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span className="text-[10px] font-semibold tracking-[0.35em] uppercase text-[#E5C158]">
+              Featured Residential Project
+            </span>
+            <h3 className="text-3xl sm:text-4xl font-serif text-white tracking-tight mt-2">
+              Residential Interiors
+            </h3>
+          </div>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#241815] border border-[#C98242]/30 text-xs text-[#D6C7B2]">
+            <MapPin className="w-3.5 h-3.5 text-[#E5C158]" />
+            <span>Hyderabad • {residentialImages.length} Site Photos</span>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {residentialImages.map((image, idx) => (
+            <div
+              key={image.src}
+              className="group relative rounded-2xl overflow-hidden bg-[#241815] border border-[#C98242]/25 hover:border-[#E5C158]/60 transition-all duration-500 shadow-lg"
+            >
+              <div className="relative h-64 sm:h-72 overflow-hidden">
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  decoding="async"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#241815]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <span className="absolute bottom-3 left-4 text-[10px] font-semibold tracking-widest uppercase text-[#F3E2B4] opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  {String(idx + 1).padStart(2, "0")} / {residentialImages.length}
                 </span>
               </div>
             </div>
